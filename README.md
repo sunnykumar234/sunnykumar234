@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sunny Kumar</h1>
+<h3 align="center">💻 MERN Stack Developer | 🚀 Building Real-World Projects</h3>
 
-<!--
-**sunnykumar234/sunnykumar234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- 🎓 BCA Student  
+- 🚀 Passionate about Full Stack Web Development  
+- 📌 Hackathon Participant (HackIndia)  
+- ⚡ Love solving real-world problems with code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,git,github" />
+</p>
+
+---
+
+## 🚀 Projects 
+- 📌 **GoStay (Hotel Booking System)**  
+
+---
+
+## 📈 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sunnykumar234&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunnykumar234&theme=tokyonight" />
+</p>
+
+---
+
+## 📫 Connect with Me
+- 📧 Email: umarsunny846@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/sunny-kumar-b82775336
+
+---
+
+## 🔥 Quote
+> "Consistency is more important than perfection."
+
+---
+
+⭐ Thanks for visiting my profile!
